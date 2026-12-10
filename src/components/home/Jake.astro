@@ -1,6 +1,6 @@
 ---
 import { Image } from 'astro:assets';
-import teamPhoto from '../../assets/home/team-photo.jpg';
+import YouTube from '../YouTube.astro';
 import demonstratingMachinery from '../../assets/home/jake/demonstrating-machinery.jpg';
 import sawmillCrew from '../../assets/home/jake/sawmill-crew-2019.jpg';
 
@@ -66,8 +66,9 @@ const points = [
     </ul>
   </div>
 
-  {/* Both lines are from the GLS portfolio deck. The team photo is older
-      than the current team; the site owner chose to use it anyway. */}
+  {/* Both lines are from the GLS portfolio deck. The team photo (now in the
+      hero) is older than the current team; the site owner chose to use it anyway. The
+      intro video moved here from the hero on 10 Dec 2026. */}
   <div class="mx-auto mt-14 grid max-w-6xl gap-6 lg:grid-cols-[2fr_3fr]">
     <div data-reveal class="flex flex-col justify-center rounded-2xl bg-gls-green-dark p-8 text-white sm:p-10">
       <p class="text-sm font-semibold uppercase tracking-wide text-white/60">Jake Mooney, founder</p>
@@ -92,20 +93,14 @@ const points = [
         }
       </div>
     </div>
-    <figure data-reveal class="relative overflow-hidden rounded-2xl">
-      <Image
-        src={teamPhoto}
-        alt="The Green Light Studio team in a timber warehouse"
-        width={800}
-        height={533}
-        class="aspect-[4/3] h-full w-full object-cover object-[50%_75%] sm:aspect-[16/9]"
-      />
-      <figcaption
-        class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/80 via-black/50 to-transparent p-5 pt-12 text-white sm:p-8 sm:pt-20"
-      >
-        <span class="block font-heading text-lg font-bold sm:text-xl">Direct partnership</span>
-        <span class="mt-1 block text-white/90">
-          Work with a remote and skilled team, from Southeast Asia since 2019.
+    <figure data-reveal class="flex flex-col justify-center">
+      <div class="overflow-hidden rounded-2xl shadow-xl ring-1 ring-black/5 [&_lite-youtube]:max-w-none">
+        <YouTube id="RDsRqIYIIvM" title="Work with Green Light Studio" hd preload playAt="7% 96%" clean />
+      </div>
+      <figcaption class="mt-4">
+        <span class="block font-heading text-lg font-bold text-gls-green-dark sm:text-xl">Direct partnership</span>
+        <span class="mt-1 block text-gls-ink/75">
+          Watch how we work with marketing teams (1 min). A remote and skilled team, from Southeast Asia since 2019.
         </span>
       </figcaption>
     </figure>
