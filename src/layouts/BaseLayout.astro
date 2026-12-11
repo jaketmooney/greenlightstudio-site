@@ -36,6 +36,10 @@ const ogImage = new URL(image ?? '/og-default.jpg', Astro.site);
     <meta property="og:type" content="website" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="sitemap" href="/sitemap-index.xml" />
+    {/* Google Business Profile verification (homepage only). */}
+    {Astro.url.pathname === '/' && (
+      <meta name="business-profile-verification" content="fPu4-fdSnX7fCIf4zIwxGRXAMX4dpvlFxRpLtpn1EB4" />
+    )}
     {/* Motion: switch on before first paint so revealed content never flashes
         visible-then-hidden. Skipped for reduced-motion visitors. If the reveal
         script below hasn't run within 3s, motion is switched back off so
