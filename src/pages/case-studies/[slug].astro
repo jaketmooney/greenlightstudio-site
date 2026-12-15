@@ -36,6 +36,8 @@ const tall = videos.filter((v) => v.vertical);
 // The first landscape video leads the page; the rest sit beneath it.
 const [lead, ...more] = wide;
 const podcast = entry.data.podcast;
+const website = entry.data.website;
+const siteHost = website ? new URL(website.url).hostname.replace(/^www\./, '') : '';
 const hasVideos = videos.length > 0 || podcast.length > 0;
 ---
 
@@ -45,6 +47,39 @@ const hasVideos = videos.length > 0 || podcast.length > 0;
       <p class="font-semibold text-gls-green">{client}</p>
       <h1 class="mt-2 font-heading text-3xl text-gls-green-dark sm:text-4xl">{title}</h1>
     </header>
+
+    {
+      website && (
+        <aside aria-label="The website we built" class="mx-auto mt-8 max-w-3xl">
+          <a
+            href={website.url}
+            target="_blank"
+            rel="noopener"
+            class="group block overflow-hidden rounded-2xl border border-gray-300 bg-white transition hover:border-gls-green hover:shadow-lg"
+          >
+            <div class="flex items-center gap-3 border-b border-gray-200 bg-gls-paper px-4 py-2.5">
+              <span class="flex gap-1.5" aria-hidden="true">
+                <span class="size-2.5 rounded-full bg-gray-300" />
+                <span class="size-2.5 rounded-full bg-gray-300" />
+                <span class="size-2.5 rounded-full bg-gray-300" />
+              </span>
+              <span class="min-w-0 flex-1 truncate rounded-full bg-white px-3 py-1 text-sm text-gray-600">
+                <span aria-hidden="true">🔒 </span>{siteHost}
+              </span>
+            </div>
+            <div class="flex flex-wrap items-center justify-between gap-4 p-5 sm:p-6">
+              <div>
+                <p class="text-sm font-semibold uppercase tracking-wider text-gls-green">The website we built</p>
+                <p class="mt-1 font-heading text-xl text-gls-green-dark sm:text-2xl">{website.label ?? client}</p>
+              </div>
+              <span class="inline-flex items-center gap-2 rounded bg-gls-green px-5 py-2.5 font-semibold text-white transition group-hover:bg-gls-green-dark">
+                Visit the live site <span aria-hidden="true" class="transition group-hover:translate-x-1">→</span>
+              </span>
+            </div>
+          </a>
+        </aside>
+      )
+    }
 
     {
       hasVideos && (

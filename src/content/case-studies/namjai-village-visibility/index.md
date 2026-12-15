@@ -8,6 +8,7 @@ services: ["Branding", "Website Design", "Podcast Production", "SEO"]
 results: []
 publishDate: 2025-05-25
 featured: false
+website: { url: "https://www.namjaivillage.com/" }
 legacyPath: "/how-we-helping-namjai-village-get-seen"
 ---
 

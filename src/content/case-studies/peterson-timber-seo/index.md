@@ -9,6 +9,7 @@ results:
   - { value: "#1", label: "Google search ranking", delta: "from zero online presence" }
 publishDate: 2025-11-30
 featured: true
+website: { url: "https://www.petersontimber.com/" }
 legacyPath: "/case-studies/peterson-timber-digital-home-seo-success"
 ---
 

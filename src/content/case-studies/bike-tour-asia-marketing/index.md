@@ -15,6 +15,7 @@ videos:
   - { id: "Wsx06whLwcU", title: "Charity Ride 2021 | Mae Hong Son Loop" }
 publishDate: 2026-02-24
 featured: true
+website: { url: "https://www.biketourasia.com/" }
 legacyPath: "/tackling-outdated-marketing-and-budget-constraints-bike-tour-asia-case-study"
 ---
 

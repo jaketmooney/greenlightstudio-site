@@ -8,6 +8,7 @@ services: ["Website Design", "Branding", "Bilingual Website"]
 results: []
 publishDate: 2025-06-11
 featured: false
+website: { url: "https://www.vpshispeed.com/" }
 legacyPath: "/transforming-vps-hispeeds-website-for-a-modern-customer-focused-brand"
 ---
 

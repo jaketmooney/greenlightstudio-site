@@ -8,6 +8,7 @@ services: ["Website Design", "Bilingual Website", "Photography"]
 results: []
 publishDate: 2025-04-23
 featured: false
+website: { url: "https://www.bokluaview.com/" }
 legacyPath: "/case-study-boklua-view-resort-website"
 ---
 

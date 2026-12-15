@@ -11,6 +11,7 @@ videos:
   - { id: "jIQNzWjojUw", title: "Boklua View Resort (teaser)" }
 publishDate: 2025-04-25
 featured: false
+website: { url: "https://www.bokluaview.com/" }
 legacyPath: "/case-study-boklua-view-resort-video"
 ---
 

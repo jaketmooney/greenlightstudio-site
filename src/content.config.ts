@@ -48,6 +48,8 @@ const caseStudies = defineCollection({
       podcast: z
         .array(z.object({ id: z.string(), title: z.string() }))
         .default([]),
+      // Live site we built or rebuilt; shown as a card at the top of the page.
+      website: z.object({ url: z.string().url(), label: z.string().optional() }).optional(),
       publishDate: z.coerce.date(),
       featured: z.boolean().default(false),
       legacyPath: z.string(),

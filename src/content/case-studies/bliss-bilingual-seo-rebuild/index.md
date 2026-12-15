@@ -8,6 +8,7 @@ services: ["Website Design", "Bilingual SEO", "Content Strategy"]
 results: []
 publishDate: 2025-10-01
 featured: false
+website: { url: "https://www.blisscleanandcare.com/" }
 legacyPath: "/case-studies/bliss-bilingual-seo-rebuild"
 ---
 

@@ -8,6 +8,7 @@ services: ["Marketing Strategy", "Website Design", "Podcast Production"]
 results: []
 publishDate: 2025-11-12
 featured: false
+website: { url: "https://www.algercoaching.com/" }
 legacyPath: "/case-studies/how-alger-consulting-built-a-coaching-brand-the-calm-way"
 ---
 
